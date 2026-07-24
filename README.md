@@ -48,4 +48,5 @@ Stale content while debugging: editing completion.html while the Node process wa
 
 
 ![Node and npm version check](./screenshots/node-version.png)
-![Working app homepage](./screenshots/homepage.png)
+![Working app homepage](./screenshots/homepage1.png)
+![Working app homepage](./screenshots/homepage2.png)
